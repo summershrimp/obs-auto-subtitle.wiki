@@ -31,4 +31,4 @@
 请确保阿里云**实时语音转写**中拥有足够的配额，并且插件配置中填写的是**实时语音转写**服务的相关鉴权参数，并且AccessToken是最新生成的。阿里云的AccessToken会在生成24小时后过期。
 
 ## Q5: 能不能添加 XXXX 功能
-这是我的业余兴趣项目，而且是开源的，功能新增的时效性会比较随缘。有编程能里的话欢迎自己实现你需要的功能并且提交Pull Request给我~ 配置编译环境的方法请参考项目的CI配置文件[azure-pipeline.yml](https://github.com/summershrimp/obs-auto-subtitle/blob/master/azure-pipelines.yml)。
+这是我的业余兴趣项目，而且是开源的，功能新增的时效性会比较随缘。有编程能里的话欢迎自己实现你需要的功能并且提交Pull Request给我~ 配置编译环境的方法请参考项目的CI配置文件[.github/actions](https://github.com/summershrimp/obs-auto-subtitle/tree/master/.github/actions)。
