@@ -1,12 +1,12 @@
 ## 使用说明
 ### 创建文字源
-创建 **文本（GDI+/Freetype2）** 文字源 ~~**文本（Freetype2）** 文字源（Windows版OBS在过时源中）~~，并调整相关设置。推荐设置最大宽度为画布宽度 （仅freetype），推荐修改源名称。
+创建 **文本（GDI+/Freetype2）** 文字源，并调整相关设置。推荐设置文本框的最大宽度为画布宽度，推荐修改源名称。
 
 ![](https://github.com/summershrimp/obs-auto-subtitle/blob/master/images/obs-source-text.png)
 
 
 ### 创建自动字幕滤镜
-选择您想用于生成字幕的音频源，并添加滤镜
+选择您想用于生成字幕的音频源，并添加**滤镜**
 
 ![](https://github.com/summershrimp/obs-auto-subtitle/blob/master/images/obs-source-audio.png)
 
